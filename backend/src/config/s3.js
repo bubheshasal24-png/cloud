@@ -1,11 +1,11 @@
 const { S3Client } = require("@aws-sdk/client-s3");
 
-// Source bucket: Mumbai
+// Source bucket: Hyderabad
 const sourceS3 = new S3Client({
   region: "ap-south-2"
 });
 
-// Destination bucket: US East
+// Destination bucket: US East (N. Virginia)
 const destinationS3 = new S3Client({
   region: "us-east-1"
 });
